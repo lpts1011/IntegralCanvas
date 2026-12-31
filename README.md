@@ -1,5 +1,9 @@
 # IntegralCanvas 2.0
 
+> **IntegralCanvas is part of [Integral Studio](https://github.com/lpts1011/Integral-Calculator) now**, one program for the Mac and the [browser](https://lpts1011.github.io/Integral-Calculator/). Since version 2.0.0 everything new is there. This repository is kept as it was and does not change any more.
+>
+> Its versions are 1.2.0 in the [common numbering](https://github.com/lpts1011/Integral-Calculator/blob/main/docs/VERSIONS.md), with [their releases](https://github.com/lpts1011/Integral-Calculator/releases/tag/canvas-v2.0).
+
 A graphing calculator built around integrals. You type on the left, see graphs at the top right and read worked steps at the bottom right.
 
 Functions and equations are drawn as you type. Integrals get an exact answer, worked steps and a shaded area. Sliders and limits can be dragged.
